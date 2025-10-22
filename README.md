@@ -1,4 +1,4 @@
-##📘 Overview
+📘 Overview
 
 Quantum Information forms the foundation of quantum computing, describing how information is represented, manipulated, and measured in quantum systems.
 This project provides clear, code-based demonstrations of these principles using Qiskit — blending mathematical intuition with practical simulation.
